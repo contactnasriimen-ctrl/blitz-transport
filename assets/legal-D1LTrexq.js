@@ -1,0 +1,1 @@
+import{i as o}from"./cookie-B6dtMBoz.js";o();const l=document.getElementById("top"),t=document.getElementById("year");t&&(t.textContent=new Date().getFullYear());const e=()=>l.classList.toggle("is-scrolled",scrollY>10);addEventListener("scroll",e,{passive:!0});e();
